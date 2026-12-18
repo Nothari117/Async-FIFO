@@ -1,0 +1,2508 @@
+# //  Questa Sim-64
+# //  Version 2021.3_1 linux_x86_64 Aug 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading project read_pointer
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:47 on May 20,2025
+# vlog -reportprogress 300 -lint write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 21:13:47 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:47 on May 20,2025
+# vlog -reportprogress 300 -lint read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 21:13:47 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:47 on May 20,2025
+# vlog -reportprogress 300 -lint synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 21:13:47 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:47 on May 20,2025
+# vlog -reportprogress 300 -lint fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 21:13:48 on May 20,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:48 on May 20,2025
+# vlog -reportprogress 300 -lint async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 21:13:48 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:48 on May 20,2025
+# vlog -reportprogress 300 -lint async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:48 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:48 on May 20,2025
+# vlog -reportprogress 300 -lint transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:48 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:48 on May 20,2025
+# vlog -reportprogress 300 -lint generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:49 on May 20,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:49 on May 20,2025
+# vlog -reportprogress 300 -lint driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:49 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:49 on May 20,2025
+# vlog -reportprogress 300 -lint monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:49 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:49 on May 20,2025
+# vlog -reportprogress 300 -lint scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:49 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:49 on May 20,2025
+# vlog -reportprogress 300 -lint env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 21:13:50 on May 20,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:50 on May 20,2025
+# vlog -reportprogress 300 -lint tb_async_fifo_top.sv "+acc" -sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 21:13:50 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 21:13:50 on May 20,2025
+# vlog -reportprogress 300 -cover bcst tb_async_fifo_top.sv async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 21:13:50 on May 20,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Error: No Design Loaded!
+# Error in macro ./run.do line 18
+# No Design Loaded!
+#     while executing
+# "run -all"
+vsim work.tb_async_fifo_top -voptargs=+acc
+# vsim work.tb_async_fifo_top -voptargs="+acc" 
+# Start time: 21:14:32 on May 20,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: async_fifo_top.sv(20): (vopt-2685) [TFMPC] - Too few port connections for 'memory'.  Expected 12, found 11.
+# ** Warning: async_fifo_top.sv(20): (vopt-2718) [TFMPC] - Missing connection for port 'empty'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.tb_async_fifo_top_sv_unit(fast)
+# Loading work.tb_async_fifo_top(fast)
+# Loading work.async_fifo_if(fast__2)
+# Loading work.async_fifo_top(fast)
+# Loading work.fifo_memory(fast)
+# Loading work.read_pointer(fast)
+# Loading work.write_pointer(fast)
+# Loading work.sync_2ff(fast)
+# Loading work.async_fifo_if(fast)
+add wave -position insertpoint  \
+sim:/tb_async_fifo_top/ADDR_SIZE \
+sim:/tb_async_fifo_top/DATA_SIZE \
+sim:/tb_async_fifo_top/env
+run -all
+# reset started
+# time                    0 : read:memory[0] => x 
+# write at time                   5 :current location : memory[0] <=  data: x 
+# write at time                  15 :current location : memory[0] <=  data: x 
+# DRIVER reset ended
+# write at time                  25 :current location : memory[0] <=  data: x 
+# write at time                  35 :current location : memory[0] <=  data: x 
+# Generator started
+# [GEN]:At time                   36: write_data = a3 
+# driver started
+# DRIVER TRANSFER: 1
+# monitor started
+# write at time                  45 :prev_write_data: 0 ,write_data:a3 ,write_address:0,prev_write_address: 0  
+# write at time                  45 :previous location : memory[0] <= prev data: x 
+# write at time                  45 :current location : memory[0] <=  data: x 
+# [DRV]:At time                   45: write_data = a3 
+# time                   45 : read:memory[0] => a3 
+# write at time                  55 :current location : memory[0] <=  data: a3 
+# [MON]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = a3,write_address = 0,read_address=0,  read_data = x , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   60: write_data = 71 
+# DRIVER TRANSFER: 2
+# write at time                  65 :prev_write_data: 0 ,write_data:71 ,write_address:1,prev_write_address: 0  
+# write at time                  65 :previous location : memory[0] <= prev data: a3 
+# write at time                  65 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   65: write_data = 71 
+# time                   65 : read:memory[0] => a3 
+# write at time                  75 :current location : memory[1] <=  data: 71 
+# [MON]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = 71,write_address = 1,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   84: write_data = d9 
+# DRIVER TRANSFER: 3
+# write at time                  85 :prev_write_data: 71 ,write_data:d9 ,write_address:2,prev_write_address: 1  
+# write at time                  85 :previous location : memory[1] <= prev data: 71 
+# write at time                  85 :current location : memory[2] <=  data: x 
+# [DRV]:At time                   85: write_data = d9 
+# time                   85 : read:memory[0] => a3 
+# write at time                  95 :current location : memory[2] <=  data: d9 
+# write at time                 105 :current location : memory[3] <=  data: x 
+# [MON]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = d9,write_address = 2,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  108: write_data = bd 
+# DRIVER TRANSFER: 4
+# write at time                 115 :prev_write_data: d9 ,write_data:bd ,write_address:3,prev_write_address: 2  
+# write at time                 115 :previous location : memory[2] <= prev data: d9 
+# write at time                 115 :current location : memory[3] <=  data: x 
+# [DRV]:At time                  115: write_data = bd 
+# time                  115 : read:memory[0] => a3 
+# write at time                 125 :current location : memory[3] <=  data: bd 
+# [MON]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = bd,write_address = 3,read_address=0,  read_data = a3 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  132: write_data = d2 
+# DRIVER TRANSFER: 5
+# time                  132 : read:memory[1] => 71 
+# write at time                 135 :prev_write_data: bd ,write_data:d2 ,write_address:4,prev_write_address: 3  
+# write at time                 135 :previous location : memory[3] <= prev data: bd 
+# write at time                 135 :current location : memory[4] <=  data: x 
+# [DRV]:At time                  135: write_data = d2 
+# time                  135 : read:memory[1] => 71 
+# write at time                 145 :current location : memory[4] <=  data: d2 
+# write at time                 155 :current location : memory[5] <=  data: x 
+# [MON]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = d2,write_address = 4,read_address=1,  read_data = 71 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  156: write_data = aa 
+# DRIVER TRANSFER: 6
+# write at time                 165 :prev_write_data: d2 ,write_data:aa ,write_address:5,prev_write_address: 4  
+# write at time                 165 :previous location : memory[4] <= prev data: d2 
+# write at time                 165 :current location : memory[5] <=  data: x 
+# [DRV]:At time                  165: write_data = aa 
+# time                  165 : read:memory[1] => 71 
+# write at time                 175 :current location : memory[5] <=  data: aa 
+# [MON]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [SCO]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [REF]: write_data = aa,write_address = 5,read_address=1,  read_data = 71 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  180: write_data = 86 
+# DRIVER TRANSFER: 7
+# time                  180 : read:memory[2] => d9 
+# write at time                 185 :prev_write_data: aa ,write_data:86 ,write_address:6,prev_write_address: 5  
+# write at time                 185 :previous location : memory[5] <= prev data: aa 
+# write at time                 185 :current location : memory[6] <=  data: x 
+# [DRV]:At time                  185: write_data = 86 
+# time                  185 : read:memory[2] => d9 
+# write at time                 195 :current location : memory[6] <=  data: 86 
+# [MON]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [SCO]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [REF]: write_data = 86,write_address = 6,read_address=2,  read_data = d9 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  204: write_data = 44 
+# DRIVER TRANSFER: 8
+# time                  204 : read:memory[3] => bd 
+# write at time                 205 :prev_write_data: 86 ,write_data:44 ,write_address:7,prev_write_address: 6  
+# write at time                 205 :previous location : memory[6] <= prev data: 86 
+# write at time                 205 :current location : memory[7] <=  data: x 
+# [DRV]:At time                  205: write_data = 44 
+# time                  205 : read:memory[3] => bd 
+# write at time                 215 :current location : memory[7] <=  data: 44 
+# write at time                 225 :current location : memory[8] <=  data: x 
+# [MON]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [SCO]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [REF]: write_data = 44,write_address = 7,read_address=3,  read_data = bd , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  228: write_data = 58 
+# DRIVER TRANSFER: 9
+# time                  228 : read:memory[4] => d2 
+# write at time                 235 :prev_write_data: 44 ,write_data:58 ,write_address:8,prev_write_address: 7  
+# write at time                 235 :previous location : memory[7] <= prev data: 44 
+# write at time                 235 :current location : memory[8] <=  data: x 
+# [DRV]:At time                  235: write_data = 58 
+# time                  235 : read:memory[4] => d2 
+# write at time                 245 :current location : memory[8] <=  data: 58 
+# [MON]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [SCO]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [REF]: write_data = 58,write_address = 8,read_address=4,  read_data = d2 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  252: write_data = 49 
+# DRIVER TRANSFER: 10
+# time                  252 : read:memory[5] => aa 
+# write at time                 255 :prev_write_data: 58 ,write_data:49 ,write_address:9,prev_write_address: 8  
+# write at time                 255 :previous location : memory[8] <= prev data: 58 
+# write at time                 255 :current location : memory[9] <=  data: x 
+# [DRV]:At time                  255: write_data = 49 
+# time                  255 : read:memory[5] => aa 
+# write at time                 265 :current location : memory[9] <=  data: 49 
+# write at time                 275 :current location : memory[a] <=  data: x 
+# [MON]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [SCO]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [REF]: write_data = 49,write_address = 9,read_address=5,  read_data = aa , empty = 0,full = 0
+# ** Note: $finish    : env.sv(65)
+#    Time: 276 ns  Iteration: 3  Instance: /tb_async_fifo_top
+# Break in Task tb_async_fifo_top_sv_unit/environment::post_test at env.sv line 65
+# Symbol DATA_SIZE is not logged.
+# Symbol ADDR_SIZE is not logged.
+quit -sim
+# End time: 21:15:46 on May 20,2025, Elapsed time: 0:01:14
+# Errors: 0, Warnings: 3
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:19 on May 21,2025
+# vlog -reportprogress 300 -lint write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 11:16:19 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:20 on May 21,2025
+# vlog -reportprogress 300 -lint read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 11:16:20 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:20 on May 21,2025
+# vlog -reportprogress 300 -lint synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 11:16:20 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:20 on May 21,2025
+# vlog -reportprogress 300 -lint fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 11:16:20 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:20 on May 21,2025
+# vlog -reportprogress 300 -lint async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 11:16:20 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:20 on May 21,2025
+# vlog -reportprogress 300 -lint async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:21 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:21 on May 21,2025
+# vlog -reportprogress 300 -lint transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:21 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:21 on May 21,2025
+# vlog -reportprogress 300 -lint generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:21 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:21 on May 21,2025
+# vlog -reportprogress 300 -lint driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:21 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:21 on May 21,2025
+# vlog -reportprogress 300 -lint monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:22 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:22 on May 21,2025
+# vlog -reportprogress 300 -lint scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:22 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:22 on May 21,2025
+# vlog -reportprogress 300 -lint env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:16:22 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:22 on May 21,2025
+# vlog -reportprogress 300 -lint tb_async_fifo_top.sv "+acc" -sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:16:22 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:16:22 on May 21,2025
+# vlog -reportprogress 300 -cover bcst tb_async_fifo_top.sv async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:16:23 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Error: No Design Loaded!
+# Error in macro ./run.do line 18
+# No Design Loaded!
+#     while executing
+# "run -all"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:03 on May 21,2025
+# vlog -reportprogress 300 -lint write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 11:17:04 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:04 on May 21,2025
+# vlog -reportprogress 300 -lint read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 11:17:04 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:04 on May 21,2025
+# vlog -reportprogress 300 -lint synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 11:17:04 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:04 on May 21,2025
+# vlog -reportprogress 300 -lint fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 11:17:04 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:04 on May 21,2025
+# vlog -reportprogress 300 -lint async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 11:17:04 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:05 on May 21,2025
+# vlog -reportprogress 300 -lint async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:05 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:05 on May 21,2025
+# vlog -reportprogress 300 -lint transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:05 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:05 on May 21,2025
+# vlog -reportprogress 300 -lint generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:05 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:05 on May 21,2025
+# vlog -reportprogress 300 -lint driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:05 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:05 on May 21,2025
+# vlog -reportprogress 300 -lint monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:06 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:06 on May 21,2025
+# vlog -reportprogress 300 -lint scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:06 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:06 on May 21,2025
+# vlog -reportprogress 300 -lint env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:17:06 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:06 on May 21,2025
+# vlog -reportprogress 300 -lint tb_async_fifo_top.sv "+acc" -sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:17:06 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:17:06 on May 21,2025
+# vlog -reportprogress 300 -cover bcst tb_async_fifo_top.sv async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:17:07 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Error: No Design Loaded!
+# Error in macro ./run.do line 18
+# No Design Loaded!
+#     while executing
+# "run -all"
+do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:30:45 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" async_fifo_mem.sv 
+# ** Error: (vlog-7) Failed to open design unit file "async_fifo_mem.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 11:30:45 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: /pkgs/mentor/questa/2021.3_1/questasim/linux_x86_64/vlog failed.
+# Error in macro ./run.do line 25
+# /pkgs/mentor/questa/2021.3_1/questasim/linux_x86_64/vlog failed.
+#     while executing
+# "vlog -sv +cover async_fifo_mem.sv"
+do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:38 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 11:34:38 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:38 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 11:34:38 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:38 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 11:34:39 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:39 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 11:34:39 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:39 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 11:34:39 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:39 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:39 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:39 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:40 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:40 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:40 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:40 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:40 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:40 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:40 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:40 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:40 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:40 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:34:41 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:34:41 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" tb_async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:34:41 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -coverage work.tb_async_fifo_top 
+# Start time: 11:34:41 on May 21,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: async_fifo_top.sv(20): (vopt-2685) [TFMPC] - Too few port connections for 'memory'.  Expected 12, found 11.
+# ** Warning: async_fifo_top.sv(20): (vopt-2718) [TFMPC] - Missing connection for port 'empty'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.tb_async_fifo_top_sv_unit(fast)
+# Loading work.tb_async_fifo_top(fast)
+# Loading work.async_fifo_if(fast__2)
+# Loading work.async_fifo_top(fast)
+# Loading work.fifo_memory(fast)
+# Loading work.read_pointer(fast)
+# Loading work.write_pointer(fast)
+# Loading work.sync_2ff(fast)
+# Loading work.async_fifo_if(fast)
+# reset started
+# time                    0 : read:memory[0] => x 
+# write at time                   5 :current location : memory[0] <=  data: x 
+# write at time                  15 :current location : memory[0] <=  data: x 
+# DRIVER reset ended
+# write at time                  25 :current location : memory[0] <=  data: x 
+# write at time                  35 :current location : memory[0] <=  data: x 
+# Generator started
+# [GEN]:At time                   36: write_data = a3 
+# driver started
+# DRIVER TRANSFER: 1
+# monitor started
+# write at time                  45 :prev_write_data: 0 ,write_data:a3 ,write_address:0,prev_write_address: 0  
+# write at time                  45 :previous location : memory[0] <= prev data: x 
+# write at time                  45 :current location : memory[0] <=  data: x 
+# [DRV]:At time                   45: write_data = a3 
+# time                   45 : read:memory[0] => a3 
+# write at time                  55 :current location : memory[0] <=  data: a3 
+# [MON]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = a3,write_address = 0,read_address=0,  read_data = x , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   60: write_data = 71 
+# DRIVER TRANSFER: 2
+# write at time                  65 :prev_write_data: 0 ,write_data:71 ,write_address:1,prev_write_address: 0  
+# write at time                  65 :previous location : memory[0] <= prev data: a3 
+# write at time                  65 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   65: write_data = 71 
+# time                   65 : read:memory[0] => a3 
+# write at time                  75 :current location : memory[1] <=  data: 71 
+# [MON]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = 71,write_address = 1,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   84: write_data = d9 
+# DRIVER TRANSFER: 3
+# write at time                  85 :prev_write_data: 71 ,write_data:d9 ,write_address:2,prev_write_address: 1  
+# write at time                  85 :previous location : memory[1] <= prev data: 71 
+# write at time                  85 :current location : memory[2] <=  data: x 
+# [DRV]:At time                   85: write_data = d9 
+# time                   85 : read:memory[0] => a3 
+# write at time                  95 :current location : memory[2] <=  data: d9 
+# write at time                 105 :current location : memory[3] <=  data: x 
+# [MON]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = d9,write_address = 2,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  108: write_data = bd 
+# DRIVER TRANSFER: 4
+# write at time                 115 :prev_write_data: d9 ,write_data:bd ,write_address:3,prev_write_address: 2  
+# write at time                 115 :previous location : memory[2] <= prev data: d9 
+# write at time                 115 :current location : memory[3] <=  data: x 
+# [DRV]:At time                  115: write_data = bd 
+# time                  115 : read:memory[0] => a3 
+# write at time                 125 :current location : memory[3] <=  data: bd 
+# [MON]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = bd,write_address = 3,read_address=0,  read_data = a3 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  132: write_data = d2 
+# DRIVER TRANSFER: 5
+# time                  132 : read:memory[1] => 71 
+# write at time                 135 :prev_write_data: bd ,write_data:d2 ,write_address:4,prev_write_address: 3  
+# write at time                 135 :previous location : memory[3] <= prev data: bd 
+# write at time                 135 :current location : memory[4] <=  data: x 
+# [DRV]:At time                  135: write_data = d2 
+# time                  135 : read:memory[1] => 71 
+# write at time                 145 :current location : memory[4] <=  data: d2 
+# write at time                 155 :current location : memory[5] <=  data: x 
+# [MON]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = d2,write_address = 4,read_address=1,  read_data = 71 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  156: write_data = aa 
+# DRIVER TRANSFER: 6
+# write at time                 165 :prev_write_data: d2 ,write_data:aa ,write_address:5,prev_write_address: 4  
+# write at time                 165 :previous location : memory[4] <= prev data: d2 
+# write at time                 165 :current location : memory[5] <=  data: x 
+# [DRV]:At time                  165: write_data = aa 
+# time                  165 : read:memory[1] => 71 
+# write at time                 175 :current location : memory[5] <=  data: aa 
+# [MON]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [SCO]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [REF]: write_data = aa,write_address = 5,read_address=1,  read_data = 71 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  180: write_data = 86 
+# DRIVER TRANSFER: 7
+# time                  180 : read:memory[2] => d9 
+# write at time                 185 :prev_write_data: aa ,write_data:86 ,write_address:6,prev_write_address: 5  
+# write at time                 185 :previous location : memory[5] <= prev data: aa 
+# write at time                 185 :current location : memory[6] <=  data: x 
+# [DRV]:At time                  185: write_data = 86 
+# time                  185 : read:memory[2] => d9 
+# write at time                 195 :current location : memory[6] <=  data: 86 
+# [MON]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [SCO]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [REF]: write_data = 86,write_address = 6,read_address=2,  read_data = d9 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  204: write_data = 44 
+# DRIVER TRANSFER: 8
+# time                  204 : read:memory[3] => bd 
+# write at time                 205 :prev_write_data: 86 ,write_data:44 ,write_address:7,prev_write_address: 6  
+# write at time                 205 :previous location : memory[6] <= prev data: 86 
+# write at time                 205 :current location : memory[7] <=  data: x 
+# [DRV]:At time                  205: write_data = 44 
+# time                  205 : read:memory[3] => bd 
+# write at time                 215 :current location : memory[7] <=  data: 44 
+# write at time                 225 :current location : memory[8] <=  data: x 
+# [MON]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [SCO]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [REF]: write_data = 44,write_address = 7,read_address=3,  read_data = bd , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  228: write_data = 58 
+# DRIVER TRANSFER: 9
+# time                  228 : read:memory[4] => d2 
+# write at time                 235 :prev_write_data: 44 ,write_data:58 ,write_address:8,prev_write_address: 7  
+# write at time                 235 :previous location : memory[7] <= prev data: 44 
+# write at time                 235 :current location : memory[8] <=  data: x 
+# [DRV]:At time                  235: write_data = 58 
+# time                  235 : read:memory[4] => d2 
+# write at time                 245 :current location : memory[8] <=  data: 58 
+# [MON]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [SCO]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [REF]: write_data = 58,write_address = 8,read_address=4,  read_data = d2 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  252: write_data = 49 
+# DRIVER TRANSFER: 10
+# time                  252 : read:memory[5] => aa 
+# write at time                 255 :prev_write_data: 58 ,write_data:49 ,write_address:9,prev_write_address: 8  
+# write at time                 255 :previous location : memory[8] <= prev data: 58 
+# write at time                 255 :current location : memory[9] <=  data: x 
+# [DRV]:At time                  255: write_data = 49 
+# time                  255 : read:memory[5] => aa 
+# write at time                 265 :current location : memory[9] <=  data: 49 
+# write at time                 275 :current location : memory[a] <=  data: x 
+# [MON]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [SCO]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [REF]: write_data = 49,write_address = 9,read_address=5,  read_data = aa , empty = 0,full = 0
+# ** Note: $finish    : env.sv(65)
+#    Time: 276 ns  Iteration: 3  Instance: /tb_async_fifo_top
+# 1
+# Break in Task tb_async_fifo_top_sv_unit/environment::post_test at env.sv line 65
+# printing wave to file async_fifo_waveform.wlf
+vsim -viewcov async_fifo.ucdb
+# coverage read -dataset async_fifo async_fifo.ucdb
+# ** Error: (vish-7) Failed to open UCDB file "async_fifo.ucdb" in read mode.
+# Failed to open UCDB file "async_fifo.ucdb" in read mode.
+# Load of ucdb file failed: async_fifo.ucdb
+do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:27 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 11:58:27 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:27 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 11:58:27 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:27 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 11:58:27 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:27 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 11:58:28 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:28 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 11:58:28 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:28 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:28 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:28 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:28 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:28 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:28 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:28 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:29 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:29 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:29 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:29 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:29 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:29 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 11:58:29 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 11:58:29 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover" tb_async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 11:58:30 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 11:58:31 on May 21,2025, Elapsed time: 0:23:50
+# Errors: 1, Warnings: 3
+# vsim -voptargs="+acc" -coverage work.tb_async_fifo_top 
+# Start time: 11:58:31 on May 21,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo_top_sv_unit(fast)
+# Loading work.tb_async_fifo_top(fast)
+# Loading work.async_fifo_if(fast__2)
+# Loading work.async_fifo_top(fast)
+# Loading work.fifo_memory(fast)
+# Loading work.read_pointer(fast)
+# Loading work.write_pointer(fast)
+# Loading work.sync_2ff(fast)
+# Loading work.async_fifo_if(fast)
+# reset started
+# time                    0 : read:memory[0] => x 
+# write at time                   5 :current location : memory[0] <=  data: x 
+# write at time                  15 :current location : memory[0] <=  data: x 
+# DRIVER reset ended
+# write at time                  25 :current location : memory[0] <=  data: x 
+# write at time                  35 :current location : memory[0] <=  data: x 
+# Generator started
+# [GEN]:At time                   36: write_data = a3 
+# driver started
+# DRIVER TRANSFER: 1
+# monitor started
+# write at time                  45 :prev_write_data: 0 ,write_data:a3 ,write_address:0,prev_write_address: 0  
+# write at time                  45 :previous location : memory[0] <= prev data: x 
+# write at time                  45 :current location : memory[0] <=  data: x 
+# [DRV]:At time                   45: write_data = a3 
+# time                   45 : read:memory[0] => a3 
+# write at time                  55 :current location : memory[0] <=  data: a3 
+# [MON]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = a3,write_address = 0,read_address=0,  read_data = x , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   60: write_data = 71 
+# DRIVER TRANSFER: 2
+# write at time                  65 :prev_write_data: 0 ,write_data:71 ,write_address:1,prev_write_address: 0  
+# write at time                  65 :previous location : memory[0] <= prev data: a3 
+# write at time                  65 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   65: write_data = 71 
+# time                   65 : read:memory[0] => a3 
+# write at time                  75 :current location : memory[1] <=  data: 71 
+# [MON]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = 71,write_address = 1,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   84: write_data = d9 
+# DRIVER TRANSFER: 3
+# write at time                  85 :prev_write_data: 71 ,write_data:d9 ,write_address:2,prev_write_address: 1  
+# write at time                  85 :previous location : memory[1] <= prev data: 71 
+# write at time                  85 :current location : memory[2] <=  data: x 
+# [DRV]:At time                   85: write_data = d9 
+# time                   85 : read:memory[0] => a3 
+# write at time                  95 :current location : memory[2] <=  data: d9 
+# write at time                 105 :current location : memory[3] <=  data: x 
+# [MON]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = d9,write_address = 2,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  108: write_data = bd 
+# DRIVER TRANSFER: 4
+# write at time                 115 :prev_write_data: d9 ,write_data:bd ,write_address:3,prev_write_address: 2  
+# write at time                 115 :previous location : memory[2] <= prev data: d9 
+# write at time                 115 :current location : memory[3] <=  data: x 
+# [DRV]:At time                  115: write_data = bd 
+# time                  115 : read:memory[0] => a3 
+# write at time                 125 :current location : memory[3] <=  data: bd 
+# [MON]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = bd,write_address = 3,read_address=0,  read_data = a3 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  132: write_data = d2 
+# DRIVER TRANSFER: 5
+# time                  132 : read:memory[1] => 71 
+# write at time                 135 :prev_write_data: bd ,write_data:d2 ,write_address:4,prev_write_address: 3  
+# write at time                 135 :previous location : memory[3] <= prev data: bd 
+# write at time                 135 :current location : memory[4] <=  data: x 
+# [DRV]:At time                  135: write_data = d2 
+# time                  135 : read:memory[1] => 71 
+# write at time                 145 :current location : memory[4] <=  data: d2 
+# write at time                 155 :current location : memory[5] <=  data: x 
+# [MON]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = d2,write_address = 4,read_address=1,  read_data = 71 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  156: write_data = aa 
+# DRIVER TRANSFER: 6
+# write at time                 165 :prev_write_data: d2 ,write_data:aa ,write_address:5,prev_write_address: 4  
+# write at time                 165 :previous location : memory[4] <= prev data: d2 
+# write at time                 165 :current location : memory[5] <=  data: x 
+# [DRV]:At time                  165: write_data = aa 
+# time                  165 : read:memory[1] => 71 
+# write at time                 175 :current location : memory[5] <=  data: aa 
+# [MON]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [SCO]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [REF]: write_data = aa,write_address = 5,read_address=1,  read_data = 71 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  180: write_data = 86 
+# DRIVER TRANSFER: 7
+# time                  180 : read:memory[2] => d9 
+# write at time                 185 :prev_write_data: aa ,write_data:86 ,write_address:6,prev_write_address: 5  
+# write at time                 185 :previous location : memory[5] <= prev data: aa 
+# write at time                 185 :current location : memory[6] <=  data: x 
+# [DRV]:At time                  185: write_data = 86 
+# time                  185 : read:memory[2] => d9 
+# write at time                 195 :current location : memory[6] <=  data: 86 
+# [MON]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [SCO]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [REF]: write_data = 86,write_address = 6,read_address=2,  read_data = d9 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  204: write_data = 44 
+# DRIVER TRANSFER: 8
+# time                  204 : read:memory[3] => bd 
+# write at time                 205 :prev_write_data: 86 ,write_data:44 ,write_address:7,prev_write_address: 6  
+# write at time                 205 :previous location : memory[6] <= prev data: 86 
+# write at time                 205 :current location : memory[7] <=  data: x 
+# [DRV]:At time                  205: write_data = 44 
+# time                  205 : read:memory[3] => bd 
+# write at time                 215 :current location : memory[7] <=  data: 44 
+# write at time                 225 :current location : memory[8] <=  data: x 
+# [MON]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [SCO]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [REF]: write_data = 44,write_address = 7,read_address=3,  read_data = bd , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  228: write_data = 58 
+# DRIVER TRANSFER: 9
+# time                  228 : read:memory[4] => d2 
+# write at time                 235 :prev_write_data: 44 ,write_data:58 ,write_address:8,prev_write_address: 7  
+# write at time                 235 :previous location : memory[7] <= prev data: 44 
+# write at time                 235 :current location : memory[8] <=  data: x 
+# [DRV]:At time                  235: write_data = 58 
+# time                  235 : read:memory[4] => d2 
+# write at time                 245 :current location : memory[8] <=  data: 58 
+# [MON]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [SCO]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [REF]: write_data = 58,write_address = 8,read_address=4,  read_data = d2 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  252: write_data = 49 
+# DRIVER TRANSFER: 10
+# time                  252 : read:memory[5] => aa 
+# write at time                 255 :prev_write_data: 58 ,write_data:49 ,write_address:9,prev_write_address: 8  
+# write at time                 255 :previous location : memory[8] <= prev data: 58 
+# write at time                 255 :current location : memory[9] <=  data: x 
+# [DRV]:At time                  255: write_data = 49 
+# time                  255 : read:memory[5] => aa 
+# write at time                 265 :current location : memory[9] <=  data: 49 
+# write at time                 275 :current location : memory[a] <=  data: x 
+# [MON]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [SCO]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [REF]: write_data = 49,write_address = 9,read_address=5,  read_data = aa , empty = 0,full = 0
+# ** Note: $finish    : env.sv(65)
+#    Time: 276 ns  Iteration: 3  Instance: /tb_async_fifo_top
+# 1
+# Break in Task tb_async_fifo_top_sv_unit/environment::post_test at env.sv line 65
+# printing wave to file async_fifo_waveform.wlf
+vcover report async_fifo_coverage.ucdb
+# QuestaSim-64 vcover 2021.3_1 Coverage Utility 2021.08 Aug 15 2021
+# Start time: 12:09:17 on May 21,2025
+# vcover report async_fifo_coverage.ucdb 
+# Coverage Report Summary Data by instance
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/intf
+# === Design Unit: work.async_fifo_if
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Toggles                         66        51        15    77.27%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/memory
+# === Design Unit: work.fifo_memory
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         5         1    83.33%
+#     Conditions                       5         1         4    20.00%
+#     Statements                      18        17         1    94.44%
+#     Toggles                        106        87        19    82.07%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/read_ptr
+# === Design Unit: work.read_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         4         4         0   100.00%
+#     Expressions                      1         1         0   100.00%
+#     Statements                      13        13         0   100.00%
+#     Toggles                         68        33        35    48.52%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/write_ptr
+# === Design Unit: work.write_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         6         0   100.00%
+#     Expressions                      1         0         1     0.00%
+#     Statements                      13        13         0   100.00%
+#     Toggles                         70        40        30    57.14%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_read
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+#     Toggles                         28        13        15    46.42%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_write
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+#     Toggles                         28        15        13    53.57%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT
+# === Design Unit: work.async_fifo_top
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Toggles                         60        30        30    50.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top
+# === Design Unit: work.tb_async_fifo_top
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Statements                      12        12         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top_sv_unit
+# === Design Unit: work.tb_async_fifo_top_sv_unit
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Assertions                       1         1         0   100.00%
+#     Statements                      78        75         3    96.15%
+# 
+# 
+# TOTAL ASSERTION COVERAGE: 100.00%  ASSERTIONS: 1
+# 
+# Total Coverage By Instance (filtered view): 70.89%
+# 
+# End time: 12:09:17 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 14:50:02 on May 21,2025, Elapsed time: 2:51:31
+# Errors: 0, Warnings: 1
+do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:17 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 14:52:17 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:17 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 14:52:17 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:17 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 14:52:18 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:18 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 14:52:18 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:18 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 14:52:18 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:18 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:18 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:18 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:18 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:19 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:19 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:19 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:19 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:19 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:19 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:19 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:19 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:19 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:52:20 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 14:52:20 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" tb_async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 14:52:20 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -coverage work.tb_async_fifo_top 
+# Start time: 14:52:20 on May 21,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: async_fifo_top.sv(20): (vopt-2685) [TFMPC] - Too few port connections for 'memory'.  Expected 12, found 11.
+# ** Warning: async_fifo_top.sv(20): (vopt-2718) [TFMPC] - Missing connection for port 'empty'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.tb_async_fifo_top_sv_unit(fast)
+# Loading work.tb_async_fifo_top(fast)
+# Loading work.async_fifo_if(fast__2)
+# Loading work.async_fifo_top(fast)
+# Loading work.fifo_memory(fast)
+# Loading work.read_pointer(fast)
+# Loading work.write_pointer(fast)
+# Loading work.sync_2ff(fast)
+# Loading work.async_fifo_if(fast)
+# reset started
+# time                    0 : read:memory[0] => x 
+# write at time                   5 :current location : memory[0] <=  data: x 
+# write at time                  15 :current location : memory[0] <=  data: x 
+# DRIVER reset ended
+# write at time                  25 :current location : memory[0] <=  data: x 
+# write at time                  35 :current location : memory[0] <=  data: x 
+# Generator started
+# [GEN]:At time                   36: write_data = a3 
+# driver started
+# DRIVER TRANSFER: 1
+# monitor started
+# write at time                  45 :prev_write_data: 0 ,write_data:a3 ,write_address:0,prev_write_address: 0  
+# write at time                  45 :previous location : memory[0] <= prev data: x 
+# write at time                  45 :current location : memory[0] <=  data: x 
+# [DRV]:At time                   45: write_data = a3 
+# time                   45 : read:memory[0] => a3 
+# write at time                  55 :current location : memory[0] <=  data: a3 
+# [MON]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = a3,write_address = 0,read_address=0,  read_data = x , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   60: write_data = 71 
+# DRIVER TRANSFER: 2
+# write at time                  65 :prev_write_data: 0 ,write_data:71 ,write_address:1,prev_write_address: 0  
+# write at time                  65 :previous location : memory[0] <= prev data: a3 
+# write at time                  65 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   65: write_data = 71 
+# time                   65 : read:memory[0] => a3 
+# write at time                  75 :current location : memory[1] <=  data: 71 
+# [MON]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  84: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = 71,write_address = 1,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   84: write_data = d9 
+# DRIVER TRANSFER: 3
+# write at time                  85 :prev_write_data: 71 ,write_data:d9 ,write_address:2,prev_write_address: 1  
+# write at time                  85 :previous location : memory[1] <= prev data: 71 
+# write at time                  85 :current location : memory[2] <=  data: x 
+# [DRV]:At time                   85: write_data = d9 
+# time                   85 : read:memory[0] => a3 
+# write at time                  95 :current location : memory[2] <=  data: d9 
+# write at time                 105 :current location : memory[3] <=  data: x 
+# [MON]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                 108: read_data = a3 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = d9,write_address = 2,read_address=0,  read_data = a3 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  108: write_data = bd 
+# DRIVER TRANSFER: 4
+# write at time                 115 :prev_write_data: d9 ,write_data:bd ,write_address:3,prev_write_address: 2  
+# write at time                 115 :previous location : memory[2] <= prev data: d9 
+# write at time                 115 :current location : memory[3] <=  data: x 
+# [DRV]:At time                  115: write_data = bd 
+# time                  115 : read:memory[0] => a3 
+# write at time                 125 :current location : memory[3] <=  data: bd 
+# [MON]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 132: read_data = a3 , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = bd,write_address = 3,read_address=0,  read_data = a3 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  132: write_data = d2 
+# DRIVER TRANSFER: 5
+# time                  132 : read:memory[1] => 71 
+# write at time                 135 :prev_write_data: bd ,write_data:d2 ,write_address:4,prev_write_address: 3  
+# write at time                 135 :previous location : memory[3] <= prev data: bd 
+# write at time                 135 :current location : memory[4] <=  data: x 
+# [DRV]:At time                  135: write_data = d2 
+# time                  135 : read:memory[1] => 71 
+# write at time                 145 :current location : memory[4] <=  data: d2 
+# write at time                 155 :current location : memory[5] <=  data: x 
+# [MON]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 156: read_data = 71 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = d2,write_address = 4,read_address=1,  read_data = 71 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  156: write_data = aa 
+# DRIVER TRANSFER: 6
+# write at time                 165 :prev_write_data: d2 ,write_data:aa ,write_address:5,prev_write_address: 4  
+# write at time                 165 :previous location : memory[4] <= prev data: d2 
+# write at time                 165 :current location : memory[5] <=  data: x 
+# [DRV]:At time                  165: write_data = aa 
+# time                  165 : read:memory[1] => 71 
+# write at time                 175 :current location : memory[5] <=  data: aa 
+# [MON]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [SCO]:At time                 180: read_data = 71 , read_address = 1, empty = 0,full = 0
+# [REF]: write_data = aa,write_address = 5,read_address=1,  read_data = 71 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  180: write_data = 86 
+# DRIVER TRANSFER: 7
+# time                  180 : read:memory[2] => d9 
+# write at time                 185 :prev_write_data: aa ,write_data:86 ,write_address:6,prev_write_address: 5  
+# write at time                 185 :previous location : memory[5] <= prev data: aa 
+# write at time                 185 :current location : memory[6] <=  data: x 
+# [DRV]:At time                  185: write_data = 86 
+# time                  185 : read:memory[2] => d9 
+# write at time                 195 :current location : memory[6] <=  data: 86 
+# [MON]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [SCO]:At time                 204: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [REF]: write_data = 86,write_address = 6,read_address=2,  read_data = d9 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  204: write_data = 44 
+# DRIVER TRANSFER: 8
+# time                  204 : read:memory[3] => bd 
+# write at time                 205 :prev_write_data: 86 ,write_data:44 ,write_address:7,prev_write_address: 6  
+# write at time                 205 :previous location : memory[6] <= prev data: 86 
+# write at time                 205 :current location : memory[7] <=  data: x 
+# [DRV]:At time                  205: write_data = 44 
+# time                  205 : read:memory[3] => bd 
+# write at time                 215 :current location : memory[7] <=  data: 44 
+# write at time                 225 :current location : memory[8] <=  data: x 
+# [MON]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [SCO]:At time                 228: read_data = bd , read_address = 3, empty = 0,full = 0
+# [REF]: write_data = 44,write_address = 7,read_address=3,  read_data = bd , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  228: write_data = 58 
+# DRIVER TRANSFER: 9
+# time                  228 : read:memory[4] => d2 
+# write at time                 235 :prev_write_data: 44 ,write_data:58 ,write_address:8,prev_write_address: 7  
+# write at time                 235 :previous location : memory[7] <= prev data: 44 
+# write at time                 235 :current location : memory[8] <=  data: x 
+# [DRV]:At time                  235: write_data = 58 
+# time                  235 : read:memory[4] => d2 
+# write at time                 245 :current location : memory[8] <=  data: 58 
+# [MON]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [SCO]:At time                 252: read_data = d2 , read_address = 4, empty = 0,full = 0
+# [REF]: write_data = 58,write_address = 8,read_address=4,  read_data = d2 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  252: write_data = 49 
+# DRIVER TRANSFER: 10
+# time                  252 : read:memory[5] => aa 
+# write at time                 255 :prev_write_data: 58 ,write_data:49 ,write_address:9,prev_write_address: 8  
+# write at time                 255 :previous location : memory[8] <= prev data: 58 
+# write at time                 255 :current location : memory[9] <=  data: x 
+# [DRV]:At time                  255: write_data = 49 
+# time                  255 : read:memory[5] => aa 
+# write at time                 265 :current location : memory[9] <=  data: 49 
+# write at time                 275 :current location : memory[a] <=  data: x 
+# [MON]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [SCO]:At time                 276: read_data = aa , read_address = 5, empty = 0,full = 0
+# [REF]: write_data = 49,write_address = 9,read_address=5,  read_data = aa , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  276: write_data = e 
+# DRIVER TRANSFER: 11
+# time                  276 : read:memory[6] => 86 
+# write at time                 285 :prev_write_data: 49 ,write_data:e ,write_address:a,prev_write_address: 9  
+# write at time                 285 :previous location : memory[9] <= prev data: 49 
+# write at time                 285 :current location : memory[a] <=  data: x 
+# [DRV]:At time                  285: write_data = e 
+# time                  285 : read:memory[6] => 86 
+# write at time                 295 :current location : memory[a] <=  data: e 
+# [MON]:At time                 300: read_data = 86 , read_address = 6, empty = 0,full = 0
+# [SCO]:At time                 300: read_data = 86 , read_address = 6, empty = 0,full = 0
+# [REF]: write_data = e,write_address = a,read_address=6,  read_data = 86 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  300: write_data = e8 
+# DRIVER TRANSFER: 12
+# time                  300 : read:memory[7] => 44 
+# write at time                 305 :prev_write_data: e ,write_data:e8 ,write_address:b,prev_write_address: a  
+# write at time                 305 :previous location : memory[a] <= prev data: e 
+# write at time                 305 :current location : memory[b] <=  data: x 
+# [DRV]:At time                  305: write_data = e8 
+# time                  305 : read:memory[7] => 44 
+# write at time                 315 :current location : memory[b] <=  data: e8 
+# [MON]:At time                 324: read_data = 44 , read_address = 7, empty = 0,full = 0
+# [SCO]:At time                 324: read_data = 44 , read_address = 7, empty = 0,full = 0
+# [REF]: write_data = e8,write_address = b,read_address=7,  read_data = 44 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  324: write_data = 7d 
+# DRIVER TRANSFER: 13
+# time                  324 : read:memory[8] => 58 
+# write at time                 325 :prev_write_data: e8 ,write_data:7d ,write_address:c,prev_write_address: b  
+# write at time                 325 :previous location : memory[b] <= prev data: e8 
+# write at time                 325 :current location : memory[c] <=  data: x 
+# [DRV]:At time                  325: write_data = 7d 
+# time                  325 : read:memory[8] => 58 
+# write at time                 335 :current location : memory[c] <=  data: 7d 
+# write at time                 345 :current location : memory[d] <=  data: x 
+# [MON]:At time                 348: read_data = 58 , read_address = 8, empty = 0,full = 0
+# [SCO]:At time                 348: read_data = 58 , read_address = 8, empty = 0,full = 0
+# [REF]: write_data = 7d,write_address = c,read_address=8,  read_data = 58 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  348: write_data = 29 
+# DRIVER TRANSFER: 14
+# time                  348 : read:memory[9] => 49 
+# write at time                 355 :prev_write_data: 7d ,write_data:29 ,write_address:d,prev_write_address: c  
+# write at time                 355 :previous location : memory[c] <= prev data: 7d 
+# write at time                 355 :current location : memory[d] <=  data: x 
+# [DRV]:At time                  355: write_data = 29 
+# time                  355 : read:memory[9] => 49 
+# write at time                 365 :current location : memory[d] <=  data: 29 
+# [MON]:At time                 372: read_data = 49 , read_address = 9, empty = 0,full = 0
+# [SCO]:At time                 372: read_data = 49 , read_address = 9, empty = 0,full = 0
+# [REF]: write_data = 29,write_address = d,read_address=9,  read_data = 49 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  372: write_data = 71 
+# DRIVER TRANSFER: 15
+# time                  372 : read:memory[a] => e 
+# write at time                 375 :prev_write_data: 29 ,write_data:71 ,write_address:e,prev_write_address: d  
+# write at time                 375 :previous location : memory[d] <= prev data: 29 
+# write at time                 375 :current location : memory[e] <=  data: x 
+# [DRV]:At time                  375: write_data = 71 
+# time                  375 : read:memory[a] => e 
+# write at time                 385 :current location : memory[e] <=  data: 71 
+# write at time                 395 :current location : memory[f] <=  data: x 
+# [MON]:At time                 396: read_data = e , read_address = a, empty = 0,full = 0
+# [SCO]:At time                 396: read_data = e , read_address = a, empty = 0,full = 0
+# [REF]: write_data = 71,write_address = e,read_address=a,  read_data = e , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  396: write_data = bf 
+# DRIVER TRANSFER: 16
+# time                  396 : read:memory[b] => e8 
+# write at time                 405 :prev_write_data: 71 ,write_data:bf ,write_address:f,prev_write_address: e  
+# write at time                 405 :previous location : memory[e] <= prev data: 71 
+# write at time                 405 :current location : memory[f] <=  data: x 
+# [DRV]:At time                  405: write_data = bf 
+# time                  405 : read:memory[b] => e8 
+# write at time                 415 :current location : memory[f] <=  data: bf 
+# [MON]:At time                 420: read_data = e8 , read_address = b, empty = 0,full = 0
+# [SCO]:At time                 420: read_data = e8 , read_address = b, empty = 0,full = 0
+# [REF]: write_data = bf,write_address = f,read_address=b,  read_data = e8 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  420: write_data = cc 
+# DRIVER TRANSFER: 17
+# time                  420 : read:memory[c] => 7d 
+# write at time                 425 :prev_write_data: bf ,write_data:cc ,write_address:0,prev_write_address: f  
+# write at time                 425 :previous location : memory[f] <= prev data: bf 
+# write at time                 425 :current location : memory[0] <=  data: a3 
+# [DRV]:At time                  425: write_data = cc 
+# time                  425 : read:memory[c] => 7d 
+# write at time                 435 :prev_write_data: 0 ,write_data:cc ,write_address:0,prev_write_address: 0  
+# write at time                 435 :previous location : memory[0] <= prev data: cc 
+# write at time                 435 :current location : memory[0] <=  data: cc 
+# [MON]:At time                 444: read_data = 7d , read_address = c, empty = 0,full = 0
+# [SCO]:At time                 444: read_data = 7d , read_address = c, empty = 0,full = 0
+# [REF]: write_data = cc,write_address = 0,read_address=c,  read_data = 7d , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  444: write_data = 98 
+# DRIVER TRANSFER: 18
+# time                  444 : read:memory[d] => 29 
+# write at time                 445 :prev_write_data: 0 ,write_data:98 ,write_address:1,prev_write_address: 0  
+# write at time                 445 :previous location : memory[0] <= prev data: cc 
+# write at time                 445 :current location : memory[1] <=  data: 71 
+# [DRV]:At time                  445: write_data = 98 
+# time                  445 : read:memory[d] => 29 
+# write at time                 455 :current location : memory[2] <=  data: d9 
+# write at time                 465 :current location : memory[3] <=  data: bd 
+# [MON]:At time                 468: read_data = 29 , read_address = d, empty = 0,full = 0
+# [SCO]:At time                 468: read_data = 29 , read_address = d, empty = 0,full = 0
+# [REF]: write_data = 98,write_address = 1,read_address=d,  read_data = 29 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  468: write_data = c 
+# DRIVER TRANSFER: 19
+# time                  468 : read:memory[e] => 71 
+# write at time                 475 :prev_write_data: 98 ,write_data:c ,write_address:3,prev_write_address: 1  
+# write at time                 475 :previous location : memory[1] <= prev data: 98 
+# write at time                 475 :current location : memory[3] <=  data: bd 
+# [DRV]:At time                  475: write_data = c 
+# time                  475 : read:memory[e] => 71 
+# write at time                 485 :current location : memory[3] <=  data: c 
+# [MON]:At time                 492: read_data = 71 , read_address = e, empty = 0,full = 0
+# [SCO]:At time                 492: read_data = 71 , read_address = e, empty = 0,full = 0
+# [REF]: write_data = c,write_address = 3,read_address=e,  read_data = 71 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  492: write_data = ab 
+# DRIVER TRANSFER: 20
+# time                  492 : read:memory[f] => bf 
+# write at time                 495 :prev_write_data: c ,write_data:ab ,write_address:4,prev_write_address: 3  
+# write at time                 495 :previous location : memory[3] <= prev data: c 
+# write at time                 495 :current location : memory[4] <=  data: d2 
+# [DRV]:At time                  495: write_data = ab 
+# time                  495 : read:memory[f] => bf 
+# write at time                 505 :current location : memory[4] <=  data: ab 
+# write at time                 515 :current location : memory[5] <=  data: aa 
+# [MON]:At time                 516: read_data = bf , read_address = f, empty = 0,full = 0
+# [SCO]:At time                 516: read_data = bf , read_address = f, empty = 0,full = 0
+# [REF]: write_data = ab,write_address = 4,read_address=f,  read_data = bf , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  516: write_data = 2e 
+# DRIVER TRANSFER: 21
+# time                  516 : read:memory[0] => cc 
+# write at time                 525 :prev_write_data: ab ,write_data:2e ,write_address:5,prev_write_address: 4  
+# write at time                 525 :previous location : memory[4] <= prev data: ab 
+# write at time                 525 :current location : memory[5] <=  data: aa 
+# [DRV]:At time                  525: write_data = 2e 
+# time                  525 : read:memory[0] => cc 
+# write at time                 535 :current location : memory[5] <=  data: 2e 
+# [MON]:At time                 540: read_data = cc , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 540: read_data = cc , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = 2e,write_address = 5,read_address=0,  read_data = cc , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  540: write_data = cd 
+# DRIVER TRANSFER: 22
+# time                  540 : read:memory[1] => 98 
+# write at time                 545 :prev_write_data: 2e ,write_data:cd ,write_address:6,prev_write_address: 5  
+# write at time                 545 :previous location : memory[5] <= prev data: 2e 
+# write at time                 545 :current location : memory[6] <=  data: 86 
+# [DRV]:At time                  545: write_data = cd 
+# time                  545 : read:memory[1] => 98 
+# write at time                 555 :current location : memory[6] <=  data: cd 
+# [MON]:At time                 564: read_data = 98 , read_address = 1, empty = 0,full = 0
+# [SCO]:At time                 564: read_data = 98 , read_address = 1, empty = 0,full = 0
+# [REF]: write_data = cd,write_address = 6,read_address=1,  read_data = 98 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  564: write_data = 33 
+# DRIVER TRANSFER: 23
+# time                  564 : read:memory[2] => d9 
+# write at time                 565 :prev_write_data: cd ,write_data:33 ,write_address:7,prev_write_address: 6  
+# write at time                 565 :previous location : memory[6] <= prev data: cd 
+# write at time                 565 :current location : memory[7] <=  data: 44 
+# [DRV]:At time                  565: write_data = 33 
+# time                  565 : read:memory[2] => d9 
+# write at time                 575 :current location : memory[7] <=  data: 33 
+# write at time                 585 :current location : memory[8] <=  data: 58 
+# [MON]:At time                 588: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [SCO]:At time                 588: read_data = d9 , read_address = 2, empty = 0,full = 0
+# [REF]: write_data = 33,write_address = 7,read_address=2,  read_data = d9 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  588: write_data = 28 
+# DRIVER TRANSFER: 24
+# time                  588 : read:memory[3] => c 
+# write at time                 595 :prev_write_data: 33 ,write_data:28 ,write_address:8,prev_write_address: 7  
+# write at time                 595 :previous location : memory[7] <= prev data: 33 
+# write at time                 595 :current location : memory[8] <=  data: 58 
+# [DRV]:At time                  595: write_data = 28 
+# time                  595 : read:memory[3] => c 
+# write at time                 605 :current location : memory[8] <=  data: 28 
+# [MON]:At time                 612: read_data = c , read_address = 3, empty = 0,full = 0
+# [SCO]:At time                 612: read_data = c , read_address = 3, empty = 0,full = 0
+# [REF]: write_data = 28,write_address = 8,read_address=3,  read_data = c , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  612: write_data = 2 
+# DRIVER TRANSFER: 25
+# time                  612 : read:memory[4] => ab 
+# write at time                 615 :prev_write_data: 28 ,write_data:2 ,write_address:9,prev_write_address: 8  
+# write at time                 615 :previous location : memory[8] <= prev data: 28 
+# write at time                 615 :current location : memory[9] <=  data: 49 
+# [DRV]:At time                  615: write_data = 2 
+# time                  615 : read:memory[4] => ab 
+# write at time                 625 :current location : memory[9] <=  data: 2 
+# write at time                 635 :current location : memory[a] <=  data: e 
+# [MON]:At time                 636: read_data = ab , read_address = 4, empty = 0,full = 0
+# [SCO]:At time                 636: read_data = ab , read_address = 4, empty = 0,full = 0
+# [REF]: write_data = 2,write_address = 9,read_address=4,  read_data = ab , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  636: write_data = 77 
+# DRIVER TRANSFER: 26
+# time                  636 : read:memory[5] => 2e 
+# write at time                 645 :prev_write_data: 2 ,write_data:77 ,write_address:a,prev_write_address: 9  
+# write at time                 645 :previous location : memory[9] <= prev data: 2 
+# write at time                 645 :current location : memory[a] <=  data: e 
+# [DRV]:At time                  645: write_data = 77 
+# time                  645 : read:memory[5] => 2e 
+# write at time                 655 :current location : memory[a] <=  data: 77 
+# [MON]:At time                 660: read_data = 2e , read_address = 5, empty = 0,full = 0
+# [SCO]:At time                 660: read_data = 2e , read_address = 5, empty = 0,full = 0
+# [REF]: write_data = 77,write_address = a,read_address=5,  read_data = 2e , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  660: write_data = c7 
+# DRIVER TRANSFER: 27
+# time                  660 : read:memory[6] => cd 
+# write at time                 665 :prev_write_data: 77 ,write_data:c7 ,write_address:b,prev_write_address: a  
+# write at time                 665 :previous location : memory[a] <= prev data: 77 
+# write at time                 665 :current location : memory[b] <=  data: e8 
+# [DRV]:At time                  665: write_data = c7 
+# time                  665 : read:memory[6] => cd 
+# write at time                 675 :current location : memory[b] <=  data: c7 
+# [MON]:At time                 684: read_data = cd , read_address = 6, empty = 0,full = 0
+# [SCO]:At time                 684: read_data = cd , read_address = 6, empty = 0,full = 0
+# [REF]: write_data = c7,write_address = b,read_address=6,  read_data = cd , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  684: write_data = c 
+# DRIVER TRANSFER: 28
+# time                  684 : read:memory[7] => 33 
+# write at time                 685 :prev_write_data: c7 ,write_data:c ,write_address:c,prev_write_address: b  
+# write at time                 685 :previous location : memory[b] <= prev data: c7 
+# write at time                 685 :current location : memory[c] <=  data: 7d 
+# [DRV]:At time                  685: write_data = c 
+# time                  685 : read:memory[7] => 33 
+# write at time                 695 :current location : memory[c] <=  data: c 
+# write at time                 705 :current location : memory[d] <=  data: 29 
+# [MON]:At time                 708: read_data = 33 , read_address = 7, empty = 0,full = 0
+# [SCO]:At time                 708: read_data = 33 , read_address = 7, empty = 0,full = 0
+# [REF]: write_data = c,write_address = c,read_address=7,  read_data = 33 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  708: write_data = 98 
+# DRIVER TRANSFER: 29
+# time                  708 : read:memory[8] => 28 
+# write at time                 715 :prev_write_data: c ,write_data:98 ,write_address:d,prev_write_address: c  
+# write at time                 715 :previous location : memory[c] <= prev data: c 
+# write at time                 715 :current location : memory[d] <=  data: 29 
+# [DRV]:At time                  715: write_data = 98 
+# time                  715 : read:memory[8] => 28 
+# write at time                 725 :current location : memory[d] <=  data: 98 
+# [MON]:At time                 732: read_data = 28 , read_address = 8, empty = 0,full = 0
+# [SCO]:At time                 732: read_data = 28 , read_address = 8, empty = 0,full = 0
+# [REF]: write_data = 98,write_address = d,read_address=8,  read_data = 28 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  732: write_data = 36 
+# DRIVER TRANSFER: 30
+# time                  732 : read:memory[9] => 2 
+# write at time                 735 :prev_write_data: 98 ,write_data:36 ,write_address:e,prev_write_address: d  
+# write at time                 735 :previous location : memory[d] <= prev data: 98 
+# write at time                 735 :current location : memory[e] <=  data: 71 
+# [DRV]:At time                  735: write_data = 36 
+# time                  735 : read:memory[9] => 2 
+# write at time                 745 :current location : memory[e] <=  data: 36 
+# write at time                 755 :current location : memory[f] <=  data: bf 
+# [MON]:At time                 756: read_data = 2 , read_address = 9, empty = 0,full = 0
+# [SCO]:At time                 756: read_data = 2 , read_address = 9, empty = 0,full = 0
+# [REF]: write_data = 36,write_address = e,read_address=9,  read_data = 2 , empty = 0,full = 0
+# ** Note: $finish    : env.sv(65)
+#    Time: 756 ns  Iteration: 3  Instance: /tb_async_fifo_top
+# 1
+# Break in Task tb_async_fifo_top_sv_unit/environment::post_test at env.sv line 65
+# printing wave to file async_fifo_waveform.wlf
+vcover report async_fifo_coverage.ucdb
+# QuestaSim-64 vcover 2021.3_1 Coverage Utility 2021.08 Aug 15 2021
+# Start time: 14:53:49 on May 21,2025
+# vcover report async_fifo_coverage.ucdb 
+# Coverage Report Summary Data by instance
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/intf
+# === Design Unit: work.async_fifo_if
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Toggles                         66        51        15    77.27%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/memory
+# === Design Unit: work.fifo_memory
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         5         1    83.33%
+#     Conditions                       5         1         4    20.00%
+#     Statements                      18        17         1    94.44%
+#     Toggles                        106        87        19    82.07%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/read_ptr
+# === Design Unit: work.read_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         4         4         0   100.00%
+#     Expressions                      1         1         0   100.00%
+#     Statements                      13        13         0   100.00%
+#     Toggles                         68        33        35    48.52%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/write_ptr
+# === Design Unit: work.write_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         6         0   100.00%
+#     Expressions                      1         0         1     0.00%
+#     Statements                      13        13         0   100.00%
+#     Toggles                         70        40        30    57.14%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_read
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+#     Toggles                         28        13        15    46.42%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_write
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+#     Toggles                         28        15        13    53.57%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT
+# === Design Unit: work.async_fifo_top
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Toggles                         60        30        30    50.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top
+# === Design Unit: work.tb_async_fifo_top
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Statements                      12        12         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top_sv_unit
+# === Design Unit: work.tb_async_fifo_top_sv_unit
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Assertions                       1         1         0   100.00%
+#     Statements                      78        75         3    96.15%
+# 
+# 
+# TOTAL ASSERTION COVERAGE: 100.00%  ASSERTIONS: 1
+# 
+# Total Coverage By Instance (filtered view): 70.89%
+# 
+# End time: 14:53:50 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 15:34:42 on May 21,2025, Elapsed time: 0:42:22
+# Errors: 0, Warnings: 3
+do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is binsy@mo.ece.pdx.edu.
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:06 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" fifo_memory.sv 
+# -- Compiling module fifo_memory
+# 
+# Top level modules:
+# 	fifo_memory
+# End time: 15:40:06 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:06 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" write_pointer.sv 
+# -- Compiling module write_pointer
+# 
+# Top level modules:
+# 	write_pointer
+# End time: 15:40:06 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:06 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" read_pointer.sv 
+# -- Compiling module read_pointer
+# 
+# Top level modules:
+# 	read_pointer
+# End time: 15:40:07 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:07 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" synchronizer.sv 
+# -- Compiling module sync_2ff
+# 
+# Top level modules:
+# 	sync_2ff
+# End time: 15:40:07 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:07 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" async_fifo_top.sv 
+# -- Compiling interface async_fifo_if
+# -- Compiling module fifo_memory
+# -- Compiling module read_pointer
+# -- Compiling module write_pointer
+# -- Compiling module sync_2ff
+# -- Compiling module async_fifo_top
+# 
+# Top level modules:
+# 	async_fifo_top
+# End time: 15:40:07 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:07 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" async_fifo_interface.sv 
+# -- Compiling interface async_fifo_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:07 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:07 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" transaction.sv 
+# -- Compiling package transaction_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:08 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:08 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" generator.sv 
+# -- Compiling package generator_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:08 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:08 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" driver.sv 
+# -- Compiling package driver_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:08 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:08 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" monitor_out.sv 
+# -- Compiling package monitor_out_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:08 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:08 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" scoreboard.sv 
+# -- Compiling package scoreboard_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:08 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:08 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" env.sv 
+# -- Compiling package env_sv_unit
+# 
+# Top level modules:
+# 	--none--
+# End time: 15:40:09 on May 21,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:40:09 on May 21,2025
+# vlog -reportprogress 300 -sv "+cover=sbce" tb_async_fifo_top.sv 
+# -- Compiling package tb_async_fifo_top_sv_unit
+# -- Compiling module tb_async_fifo_top
+# 
+# Top level modules:
+# 	tb_async_fifo_top
+# End time: 15:40:09 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -coverage work.tb_async_fifo_top 
+# Start time: 15:40:09 on May 21,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: async_fifo_top.sv(20): (vopt-2685) [TFMPC] - Too few port connections for 'memory'.  Expected 12, found 11.
+# ** Warning: async_fifo_top.sv(20): (vopt-2718) [TFMPC] - Missing connection for port 'empty'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.tb_async_fifo_top_sv_unit(fast)
+# Loading work.tb_async_fifo_top(fast)
+# Loading work.async_fifo_if(fast__2)
+# Loading work.async_fifo_top(fast)
+# Loading work.fifo_memory(fast)
+# Loading work.read_pointer(fast)
+# Loading work.write_pointer(fast)
+# Loading work.sync_2ff(fast)
+# Loading work.async_fifo_if(fast)
+# reset started
+# time                    0 : read:memory[0] => x 
+# write at time                   5 :current location : memory[0] <=  data: x 
+# write at time                  15 :current location : memory[0] <=  data: x 
+# DRIVER reset ended
+# write at time                  25 :current location : memory[0] <=  data: x 
+# write at time                  35 :current location : memory[0] <=  data: x 
+# Generator started
+# [GEN]:At time                   36: write_data = 88 
+# driver started
+# DRIVER TRANSFER: 1
+# monitor started
+# write at time                  45 :prev_write_data: 0 ,write_data:88 ,write_address:0,prev_write_address: 0  
+# write at time                  45 :previous location : memory[0] <= prev data: x 
+# write at time                  45 :current location : memory[0] <=  data: x 
+# [DRV]:At time                   45: write_data = 88 
+# time                   45 : read:memory[0] => 88 
+# write at time                  55 :current location : memory[0] <=  data: 88 
+# [MON]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  60: read_data = x , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = 88,write_address = 0,read_address=0,  read_data = x , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   60: write_data = c3 
+# DRIVER TRANSFER: 2
+# write at time                  65 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   65: write_data = c3 
+# write at time                  75 :current location : memory[1] <=  data: x 
+# [MON]:At time                  84: read_data = 88 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                  84: read_data = 88 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = c3,write_address = 1,read_address=0,  read_data = 88 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                   84: write_data = f1 
+# DRIVER TRANSFER: 3
+# write at time                  85 :current location : memory[1] <=  data: x 
+# [DRV]:At time                   85: write_data = f1 
+# write at time                  95 :current location : memory[1] <=  data: x 
+# write at time                 105 :prev_write_data: 0 ,write_data:f1 ,write_address:1,prev_write_address: 0  
+# write at time                 105 :previous location : memory[0] <= prev data: 88 
+# write at time                 105 :current location : memory[1] <=  data: x 
+# time                  105 : read:memory[0] => 88 
+# [MON]:At time                 108: read_data = 88 , read_address = 0, empty = 1,full = 0
+# [SCO]:At time                 108: read_data = 88 , read_address = 0, empty = 1,full = 0
+# [REF]: write_data = f1,write_address = 1,read_address=0,  read_data = 88 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  108: write_data = ee 
+# DRIVER TRANSFER: 4
+# write at time                 115 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  115: write_data = ee 
+# write at time                 125 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 132: read_data = 88 , read_address = 0, empty = 0,full = 0
+# [SCO]:At time                 132: read_data = 88 , read_address = 0, empty = 0,full = 0
+# [REF]: write_data = ee,write_address = 1,read_address=0,  read_data = 88 , empty = 0,full = 0
+# Generator started
+# [GEN]:At time                  132: write_data = 81 
+# DRIVER TRANSFER: 5
+# time                  132 : read:memory[1] => f1 
+# write at time                 135 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  135: write_data = 81 
+# write at time                 145 :current location : memory[1] <=  data: f1 
+# write at time                 155 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 156: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 156: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 81,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  156: write_data = 9 
+# DRIVER TRANSFER: 6
+# write at time                 165 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  165: write_data = 9 
+# write at time                 175 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 180: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 180: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 9,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  180: write_data = b8 
+# DRIVER TRANSFER: 7
+# write at time                 185 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  185: write_data = b8 
+# write at time                 195 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 204: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 204: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = b8,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  204: write_data = c7 
+# DRIVER TRANSFER: 8
+# write at time                 205 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  205: write_data = c7 
+# write at time                 215 :current location : memory[1] <=  data: f1 
+# write at time                 225 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 228: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 228: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = c7,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  228: write_data = 8e 
+# DRIVER TRANSFER: 9
+# write at time                 235 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  235: write_data = 8e 
+# write at time                 245 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 252: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 252: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 8e,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  252: write_data = 23 
+# DRIVER TRANSFER: 10
+# write at time                 255 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  255: write_data = 23 
+# write at time                 265 :current location : memory[1] <=  data: f1 
+# write at time                 275 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 276: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 276: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 23,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  276: write_data = 69 
+# DRIVER TRANSFER: 11
+# write at time                 285 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  285: write_data = 69 
+# write at time                 295 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 300: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 300: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 69,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  300: write_data = 45 
+# DRIVER TRANSFER: 12
+# write at time                 305 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  305: write_data = 45 
+# write at time                 315 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 324: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 324: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 45,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  324: write_data = 19 
+# DRIVER TRANSFER: 13
+# write at time                 325 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  325: write_data = 19 
+# write at time                 335 :current location : memory[1] <=  data: f1 
+# write at time                 345 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 348: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 348: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 19,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  348: write_data = 79 
+# DRIVER TRANSFER: 14
+# write at time                 355 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  355: write_data = 79 
+# write at time                 365 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 372: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 372: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 79,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  372: write_data = 9 
+# DRIVER TRANSFER: 15
+# write at time                 375 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  375: write_data = 9 
+# write at time                 385 :current location : memory[1] <=  data: f1 
+# write at time                 395 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 396: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 396: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 9,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  396: write_data = 96 
+# DRIVER TRANSFER: 16
+# write at time                 405 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  405: write_data = 96 
+# write at time                 415 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 420: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 420: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 96,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  420: write_data = c3 
+# DRIVER TRANSFER: 17
+# write at time                 425 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  425: write_data = c3 
+# write at time                 435 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 444: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 444: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = c3,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  444: write_data = c1 
+# DRIVER TRANSFER: 18
+# write at time                 445 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  445: write_data = c1 
+# write at time                 455 :current location : memory[1] <=  data: f1 
+# write at time                 465 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 468: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 468: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = c1,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  468: write_data = d8 
+# DRIVER TRANSFER: 19
+# write at time                 475 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  475: write_data = d8 
+# write at time                 485 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 492: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 492: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = d8,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  492: write_data = 66 
+# DRIVER TRANSFER: 20
+# write at time                 495 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  495: write_data = 66 
+# write at time                 505 :current location : memory[1] <=  data: f1 
+# write at time                 515 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 516: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 516: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 66,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  516: write_data = 51 
+# DRIVER TRANSFER: 21
+# write at time                 525 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  525: write_data = 51 
+# write at time                 535 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 540: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 540: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 51,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  540: write_data = c0 
+# DRIVER TRANSFER: 22
+# write at time                 545 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  545: write_data = c0 
+# write at time                 555 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 564: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 564: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = c0,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  564: write_data = 33 
+# DRIVER TRANSFER: 23
+# write at time                 565 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  565: write_data = 33 
+# write at time                 575 :current location : memory[1] <=  data: f1 
+# write at time                 585 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 588: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 588: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 33,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  588: write_data = 8 
+# DRIVER TRANSFER: 24
+# write at time                 595 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  595: write_data = 8 
+# write at time                 605 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 612: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 612: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 8,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  612: write_data = 6f 
+# DRIVER TRANSFER: 25
+# write at time                 615 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  615: write_data = 6f 
+# write at time                 625 :current location : memory[1] <=  data: f1 
+# write at time                 635 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 636: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 636: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 6f,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  636: write_data = 8b 
+# DRIVER TRANSFER: 26
+# write at time                 645 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  645: write_data = 8b 
+# write at time                 655 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 660: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 660: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 8b,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  660: write_data = 9 
+# DRIVER TRANSFER: 27
+# write at time                 665 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  665: write_data = 9 
+# write at time                 675 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 684: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 684: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 9,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  684: write_data = cd 
+# DRIVER TRANSFER: 28
+# write at time                 685 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  685: write_data = cd 
+# write at time                 695 :current location : memory[1] <=  data: f1 
+# write at time                 705 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 708: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 708: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = cd,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  708: write_data = 38 
+# DRIVER TRANSFER: 29
+# write at time                 715 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  715: write_data = 38 
+# write at time                 725 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 732: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 732: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 38,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# Generator started
+# [GEN]:At time                  732: write_data = 14 
+# DRIVER TRANSFER: 30
+# write at time                 735 :current location : memory[1] <=  data: f1 
+# [DRV]:At time                  735: write_data = 14 
+# write at time                 745 :current location : memory[1] <=  data: f1 
+# write at time                 755 :current location : memory[1] <=  data: f1 
+# [MON]:At time                 756: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [SCO]:At time                 756: read_data = f1 , read_address = 1, empty = 1,full = 0
+# [REF]: write_data = 14,write_address = 1,read_address=1,  read_data = f1 , empty = 1,full = 0
+# ** Note: $finish    : env.sv(65)
+#    Time: 756 ns  Iteration: 3  Instance: /tb_async_fifo_top
+# 1
+# Break in Task tb_async_fifo_top_sv_unit/environment::post_test at env.sv line 65
+# printing wave to file async_fifo_waveform.wlf
+vcover report async_fifo_coverage.ucdb
+# QuestaSim-64 vcover 2021.3_1 Coverage Utility 2021.08 Aug 15 2021
+# Start time: 15:45:40 on May 21,2025
+# vcover report async_fifo_coverage.ucdb 
+# Coverage Report Summary Data by instance
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/memory
+# === Design Unit: work.fifo_memory
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         5         1    83.33%
+#     Conditions                       5         1         4    20.00%
+#     Statements                      18        17         1    94.44%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/read_ptr
+# === Design Unit: work.read_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         4         4         0   100.00%
+#     Expressions                      1         1         0   100.00%
+#     Statements                      13        13         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/write_ptr
+# === Design Unit: work.write_pointer
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         6         6         0   100.00%
+#     Expressions                      1         1         0   100.00%
+#     Statements                      13        13         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_read
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top/DUT/sync_write
+# === Design Unit: work.sync_2ff
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Branches                         2         2         0   100.00%
+#     Statements                       5         5         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top
+# === Design Unit: work.tb_async_fifo_top
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Statements                      12        12         0   100.00%
+# 
+# =================================================================================
+# === Instance: /tb_async_fifo_top_sv_unit
+# === Design Unit: work.tb_async_fifo_top_sv_unit
+# =================================================================================
+#     Enabled Coverage              Bins      Hits    Misses  Coverage
+#     ----------------              ----      ----    ------  --------
+#     Assertions                       1         1         0   100.00%
+#     Statements                      78        75         3    96.15%
+# 
+# 
+# TOTAL ASSERTION COVERAGE: 100.00%  ASSERTIONS: 1
+# 
+# Total Coverage By Instance (filtered view): 82.44%
+# 
+# End time: 15:45:40 on May 21,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 15:51:11 on May 21,2025, Elapsed time: 0:11:02
+# Errors: 0, Warnings: 3
